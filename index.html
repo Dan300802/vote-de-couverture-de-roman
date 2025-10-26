@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choisissez Votre Préface</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Choisissez Votre Couverture</h1>
+            <p class="subtitle">Lisez la préface et votez pour votre couverture préférée</p>
+        </header>
+
+        <!-- Préface unique -->
+        <div class="preface-container">
+            <div class="preface-card-single">
+                <div class="preface-header">
+                    <h2></h2>
+                </div>
+                <div class="preface-content">
+                    <p>
+                        Depuis tout petit, j’ai toujours ressenti ce besoin d’écrire.
+Écrire sur un mur, sur un tableau, sur un bout de papier, dans mon cahier, sur mon téléphone ou sur mon ordinateur.
+Aujourd’hui, j’ai enfin l’opportunité d’écrire mon premier livre, mon tout premier roman.
+
+                    </p>
+                    <p>
+                        Je n’ai pas eu à trop chercher pour trouver le titre. En grandissant, je me suis souvent interrogé — et je continue encore aujourd’hui — sur l’homme, sur la vie, à travers mes expériences personnelles ou celles de mes proches, à travers des histoires malheureuses comme heureuses.
+Tout cela m’a poussé à vouloir explorer certaines dimensions de la vie :
+
+                    </p>
+                    <p>
+                        le matériel (richesse / pauvreté),
+                        l’émotionnel (amour / haine),
+                        le moral (envie / gratitude),
+                        et le spirituel (paix du cœur / vide intérieur).
+                        
+                    </p>
+                    <p>
+                        À partir de ce moment, un mot n’a cessé de résonner en moi, partout où j’allais : l’équilibre.
+Qu’est-ce qui fait qu’un être humain — qu’il soit riche ou pauvre — parvient à trouver sa paix intérieure ?
+Ou, plus poétiquement encore : pourquoi certains trouvent-ils le bonheur dans le manque, tandis que d’autres se perdent dans l’abondance ?
+
+                    </p>
+                    <p>
+                        Tous ces tiraillements dans ma tête m’ont conduit à choisir le titre de mon tout premier roman :
+La vie, une question d’équilibre.
+
+
+                    </p>
+                    <p>
+                        Ce livre n’a pas la prétention d’apporter des réponses toutes faites.
+Il est simplement le reflet d’un voyage — celui d’un esprit en quête d’harmonie, d’un cœur qui apprend à comprendre, à pardonner, à aimer, et à se comprendre lui-même.
+Si, au fil de ces pages, tu ressens ne serait-ce qu’un écho à ta propre vie, alors ce livre aura trouvé son véritable sens.
+
+                    </p>
+                    <p>
+                        Et parce que l’équilibre se trouve aussi dans le regard des autres, j’ai choisi de créer deux couvertures différentes pour ce roman.
+Deux visions, deux ressentis, deux manières d’interpréter le même message.
+Je laisserai donc le public choisir celle qui incarnera le mieux 'La vie, une question d’équilibre'.
+Après tout, l’équilibre, c’est aussi cela : savoir écouter, partager, et trouver le juste milieu entre soi et les autres.
+
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section des couvertures -->
+        <div class="covers-section">
+            <h2 class="section-title">Choisissez votre couverture préférée</h2>
+            <p class="instruction-text">👆 Cliquez sur une couverture pour voter</p>
+            
+            <div class="covers-container">
+                <!-- Couverture 1 -->
+                <div class="cover-wrapper">
+                    <div class="cover-card" id="cover1" onclick="vote(1)">
+                        <div class="cover-image">
+                            <img src="image1.png" alt="Couverture 1">
+                        </div>
+                        <div class="cover-overlay">
+                            <h3>Couverture 1</h3>
+                        </div>
+                    </div>
+                    <div class="score-display">
+                        <span class="score-icon">📊</span>
+                        <span class="score-label">Votes</span>
+                        <span class="score-count" id="count1">0</span>
+                    </div>
+                </div>
+
+                <!-- Couverture 2 -->
+                <div class="cover-wrapper">
+                    <div class="cover-card" id="cover2" onclick="vote(2)">
+                        <div class="cover-image">
+                            <img src="image3.png" alt="Couverture 2">
+                        </div>
+                        <div class="cover-overlay">
+                            <h3>Couverture 2</h3>
+                        </div>
+                    </div>
+                    <div class="score-display">
+                        <span class="score-icon">📊</span>
+                        <span class="score-label">Votes</span>
+                        <span class="score-count" id="count2">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="thank-you-message" id="thankYouMessage" style="display: none;">
+            <div class="message-box">
+                <h2>✅ Merci pour votre vote !</h2>
+                <p>Votre opinion compte ! Le compteur a été mis à jour.</p>
+                <button class="btn-primary" onclick="closeMessage()">OK</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 Choix de Couverture - Un projet littéraire interactif</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
